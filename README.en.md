@@ -8,12 +8,12 @@ Automation scripts for Linux maintenance, PostgreSQL recovery, Windows optimizat
 
 | Script | What it does | Docs |
 |---|---|---|
-| [`orl-linux-maintenance.sh`](linux-maintenance/orl-linux-maintenance.sh) | Maintenance and optimization of Linux systems (kernel tuning, I/O, cache) | [README](linux-maintenance/README.md) |
-| [`psql-emergency-recovery.sh`](postgresql-recovery/psql-emergency-recovery.sh) | Emergency recovery for PostgreSQL with zero tolerance for downtime | [README](postgresql-recovery/README.md) |
-| [`windows-maintenance.ps1`](windows-maintenance/windows-maintenance.ps1) | Deep Windows maintenance with 28 automated steps | [README](windows-maintenance/README.md) |
-| [`solid-mass-deploy.ps1`](mass-deploy/solid-mass-deploy.ps1) | Mass SSH deploy with a GUI and parallel execution via Runspaces | [README](mass-deploy/README.md) |
-| [`ssh-setup.ps1`](ssh-setup/ssh-setup.ps1) | Automated SSH environment setup on Windows with ProxyJump | [README](ssh-setup/README.md) |
-| [`cherwell-automation/`](cherwell-automation/) | **Testing and study only.** Cherwell Service Management kit: weekly report with e-mail, reply templates, host check and REST API | [README](cherwell-automation/README.md) |
+| [`orl-linux-maintenance.sh`](linux-maintenance/orl-linux-maintenance.sh) | Maintenance and optimization of Linux systems (kernel tuning, I/O, cache) | [README](linux-maintenance/README.en.md) |
+| [`psql-emergency-recovery.sh`](postgresql-recovery/psql-emergency-recovery.sh) | Emergency recovery for PostgreSQL with zero tolerance for downtime | [README](postgresql-recovery/README.en.md) |
+| [`windows-maintenance.ps1`](windows-maintenance/windows-maintenance.ps1) | Deep Windows maintenance with 28 automated steps | [README](windows-maintenance/README.en.md) |
+| [`solid-mass-deploy.ps1`](mass-deploy/solid-mass-deploy.ps1) | Mass SSH deploy with a GUI and parallel execution via Runspaces | [README](mass-deploy/README.en.md) |
+| [`ssh-setup.ps1`](ssh-setup/ssh-setup.ps1) | Automated SSH environment setup on Windows with ProxyJump | [README](ssh-setup/README.en.md) |
+| [`cherwell-automation/`](cherwell-automation/) | **Testing and study only.** Cherwell Service Management kit: weekly report with e-mail, reply templates, host check, CSV validation and REST API | [README](cherwell-automation/README.en.md) |
 
 ## Stack
 
@@ -60,9 +60,10 @@ automation-scripts/
 │   └── README.md
 ├── cherwell-automation/
 │   ├── exemplos/
+│   │   ├── catalogo_com_erros.csv
 │   │   └── incidentes_exemplo.csv
 │   ├── cherwell-api-export.ps1
-│   ├── cherwell-bridge-test.ps1
+│   ├── cherwell-csv-check.ps1
 │   ├── cherwell-host-check.ps1
 │   ├── cherwell-reply-template.ps1
 │   ├── cherwell-weekly-report.ps1

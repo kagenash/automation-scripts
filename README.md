@@ -13,7 +13,7 @@ Scripts de automação para manutenção Linux, recuperação de PostgreSQL, oti
 | [`windows-maintenance.ps1`](windows-maintenance/windows-maintenance.ps1) | Manutenção profunda de sistemas Windows com 28 etapas automatizadas | [README](windows-maintenance/README.md) |
 | [`solid-mass-deploy.ps1`](mass-deploy/solid-mass-deploy.ps1) | Deploy em massa via SSH com interface gráfica e execução paralela via Runspaces | [README](mass-deploy/README.md) |
 | [`ssh-setup.ps1`](ssh-setup/ssh-setup.ps1) | Configuração automatizada de ambiente SSH no Windows com ProxyJump | [README](ssh-setup/README.md) |
-| [`cherwell-automation/`](cherwell-automation/) | **Apenas teste e estudo.** Kit para Cherwell Service Management: relatório semanal com e-mail, respostas padrão, checagem de host e REST API | [README](cherwell-automation/README.md) |
+| [`cherwell-automation/`](cherwell-automation/) | **Apenas teste e estudo.** Kit para Cherwell Service Management: relatório semanal com e-mail, respostas padrão, checagem de host, validação de CSV e REST API | [README](cherwell-automation/README.md) |
 
 ## Stack
 
@@ -60,9 +60,10 @@ automation-scripts/
 │   └── README.md
 ├── cherwell-automation/
 │   ├── exemplos/
+│   │   ├── catalogo_com_erros.csv
 │   │   └── incidentes_exemplo.csv
 │   ├── cherwell-api-export.ps1
-│   ├── cherwell-bridge-test.ps1
+│   ├── cherwell-csv-check.ps1
 │   ├── cherwell-host-check.ps1
 │   ├── cherwell-reply-template.ps1
 │   ├── cherwell-weekly-report.ps1
