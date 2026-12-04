@@ -14,5 +14,9 @@ end_of_line = crlf
 [*.sh]
 end_of_line = lf
 
+# Exemplo propositalmente em ANSI para demonstrar o cherwell-csv-check.ps1
+[cherwell-automation/exemplos/catalogo_com_erros.csv]
+charset = latin1
+
 [*.md]
 trim_trailing_whitespace = false

@@ -194,6 +194,7 @@ try {
         }
 
         $searchBody = $searchRequest | ConvertTo-Json -Depth 6
+        # cspell:ignore getsearchresults
         $searchUri = "$apiBaseUrl/api/V1/getsearchresults"
         $searchResponse = Invoke-RestMethod -Method Post -Uri $searchUri -Headers $requestHeaders -Body $searchBody -ContentType "application/json"
 

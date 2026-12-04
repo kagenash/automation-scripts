@@ -1,4 +1,4 @@
-﻿{
+{
     // ---- Geral ----
     "files.encoding": "utf8",
     "files.trimTrailingWhitespace": true,
@@ -29,7 +29,7 @@
     "powershell.integratedConsole.showOnStartup": false,
     "powershell.promptToUpdatePowerShell": false,
 
-    // ---- Shell (roda em Linux: LF obrigatÃ³rio) ----
+    // ---- Shell (roda em Linux: LF obrigatório) ----
     "[shellscript]": {
         "files.encoding": "utf8",
         "files.eol": "\n",
@@ -48,9 +48,25 @@
         "editor.wordWrap": "on"
     },
     "cSpell.language": "en,pt-BR",
-    "cSpell.words": ["Cherwell", "CherwellAPI", "busObId", "busobid", "busobname", "fieldId", "Clixml", "DPAPI", "OAuth", "SAML", "psql", "shellcheck"],
+    "cSpell.words": [
+        "busobid",
+        "busObId",
+        "busobname",
+        "Cherwell",
+        "CherwellAPI",
+        "Clixml",
+        "DPAPI",
+        "fieldId",
+        "getbusinessobjectschema",
+        "getbusinessobjectsummary",
+        "getsearchresults",
+        "OAuth",
+        "psql",
+        "SAML",
+        "shellcheck"
+    ],
 
-    // ---- Terminal: PowerShell padrÃ£o, Git Bash disponÃ­vel ----
+    // ---- Terminal: PowerShell padrão, Git Bash disponível ----
     "terminal.integrated.defaultProfile.windows": "PowerShell",
 
     // ---- Git ----
