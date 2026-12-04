@@ -1,0 +1,10 @@
+Serviço;Categoria;Subcategoria;Equipe;Prioridade;Descrição
+Central de serviço de TI;E-mail;Alteração;N1;3;Alterar configuração da caixa de e-mail
+Central de serviço de TI;E-mail;Relatar falha;N1;2;E-mail não envia nem recebe
+Impressão;Impressora;Sem impressão ;N1;3;Impressora não imprime, verificar a fila
+Impressão;Impressora;Troca de toner;;4;Solicitar troca de toner
+Suporte ao funcionário;Acesso;Configuração de novo funcionário;N2;3;Criar conta; e-mail e acessos
+
+Infraestrutura;Servidor;Relatar falha;N3;1;Servidor fora do ar
+Infraestrutura;Rede;Lentidão;N2;2;Rede lenta em todo o andar, sem causa aparente e afetando vários setores ao mesmo tempo, com relatos desde segunda
+Infraestrutura;Servidor;ManutenÃ§Ã£o;N3;3;Janela de manutenÃ§Ã£o programada
